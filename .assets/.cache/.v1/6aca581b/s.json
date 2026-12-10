@@ -1,1 +1,1 @@
-{"run":"48607199382","url":"","port":"","health":"","restarts":0,"up":86,"ts":1796924574,"status":"running","err":"2026-12-10 17:42:47,575 - root - ERROR - Intention Analysis failed: Error code: 401 - Invalid API Key"}
+{"run":"48607199382","url":"","port":"","health":"","restarts":0,"up":388,"ts":1796924876,"status":"running","err":"2026-12-10 17:47:46,679 - root - ERROR - Error with model openai/gpt-oss-120b using client <openai.AsyncOpenAI object at 0x7e781c9e1480>: Error code: 401 - Invalid API Key"}
